@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:sheet="http://pluginmauibottomsheet.com"
+             BackgroundColor="#50FF0000"
+             x:Class="BottomSheetIssues.ModalPage">
+
+    <StackLayout>
+
+        <sheet:BottomSheet
+             ZIndex="100"
+             BackgroundColor="White"
+             IsOpen="True"
+             IsModal="False"
+             IsVisible="True"
+             HasHandle="True"
+             IsDraggable="True"
+             States="Peek,Medium,Large"
+             CurrentState="Medium">
+
+            <sheet:BottomSheet.Content>
+                <sheet:BottomSheetContent>
+                    <sheet:BottomSheetContent.ContentTemplate>
+                        <DataTemplate>
+
+                            <StackLayout>
+                                <Label Text="this is bottom sheet" FontSize="30" VerticalOptions="CenterAndExpand" HorizontalOptions="CenterAndExpand" TextColor="Black"></Label>
+                            </StackLayout>
+
+                        </DataTemplate>
+                    </sheet:BottomSheetContent.ContentTemplate>
+                </sheet:BottomSheetContent>
+            </sheet:BottomSheet.Content>
+        </sheet:BottomSheet>
+
+    </StackLayout>
+
+</ContentPage>
